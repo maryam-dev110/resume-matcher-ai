@@ -1,0 +1,60 @@
+{"job_id": "JOB-001", "title": "Full Stack Developer", "required_skills": ["Machine Learning", "SQL", "Node.js"], "created_at": "2026-07-29T00:00:00"}
+{"job_id": "JOB-002", "title": "Data Analyst", "required_skills": ["SQL", "FastAPI", "React"], "created_at": "2026-08-26T00:00:00"}
+{"job_id": "JOB-003", "title": "Data Analyst", "required_skills": ["FastAPI", "Machine Learning", "Node.js"], "created_at": "2026-07-02T00:00:00"}
+{"job_id": "JOB-004", "title": "Data Analyst", "required_skills": ["FastAPI", "SQL", "Node.js"], "created_at": "2026-09-29T00:00:00"}
+{"job_id": "JOB-005", "title": "ML Ops Intern", "required_skills": ["SQL", "Node.js", "Machine Learning"], "created_at": "2026-07-11T00:00:00"}
+{"job_id": "JOB-006", "title": "Junior AI Engineer", "required_skills": ["SQL", "FastAPI", "React"], "created_at": "2026-07-07T00:00:00"}
+{"job_id": "JOB-007", "title": "ML Ops Intern", "required_skills": ["FastAPI", "React", "Machine Learning"], "created_at": "2026-09-23T00:00:00"}
+{"job_id": "JOB-008", "title": "Data Analyst", "required_skills": ["SQL", "Node.js", "React"], "created_at": "2026-06-06T00:00:00"}
+{"job_id": "JOB-009", "title": "ML Ops Intern", "required_skills": ["React", "Python", "SQL"], "created_at": "2026-09-27T00:00:00"}
+{"job_id": "JOB-010", "title": "Python Backend Developer", "required_skills": ["React", "SQL", "Machine Learning"], "created_at": "2026-06-28T00:00:00"}
+{"job_id": "JOB-011", "title": "Junior AI Engineer", "required_skills": ["FastAPI", "SQL", "React"], "created_at": "2026-06-18T00:00:00"}
+{"job_id": "JOB-012", "title": "Junior AI Engineer", "required_skills": ["FastAPI", "React", "Node.js"], "created_at": "2026-07-02T00:00:00"}
+{"job_id": "JOB-013", "title": "Python Backend Developer", "required_skills": ["React", "FastAPI", "Node.js"], "created_at": "2026-08-21T00:00:00"}
+{"job_id": "JOB-014", "title": "ML Ops Intern", "required_skills": ["Python", "React", "Machine Learning"], "created_at": "2026-07-13T00:00:00"}
+{"job_id": "JOB-015", "title": "Python Backend Developer", "required_skills": ["Python", "Node.js", "React"], "created_at": "2026-08-10T00:00:00"}
+{"job_id": "JOB-016", "title": "Python Backend Developer", "required_skills": ["Machine Learning", "React", "FastAPI"], "created_at": "2026-08-23T00:00:00"}
+{"job_id": "JOB-017", "title": "Junior AI Engineer", "required_skills": ["SQL", "React", "FastAPI"], "created_at": "2026-08-22T00:00:00"}
+{"job_id": "JOB-018", "title": "Junior AI Engineer", "required_skills": ["Python", "FastAPI", "Node.js"], "created_at": "2026-08-08T00:00:00"}
+{"job_id": "JOB-019", "title": "Junior AI Engineer", "required_skills": ["Node.js", "Machine Learning", "React"], "created_at": "2026-09-28T00:00:00"}
+{"job_id": "JOB-020", "title": "Data Analyst", "required_skills": ["Machine Learning", "React", "Node.js"], "created_at": "2026-09-28T00:00:00"}
+{"job_id": "JOB-021", "title": "Full Stack Developer", "required_skills": ["Python", "React", "SQL"], "created_at": "2026-08-12T00:00:00"}
+{"job_id": "JOB-022", "title": "Full Stack Developer", "required_skills": ["Python", "SQL", "FastAPI"], "created_at": "2026-07-29T00:00:00"}
+{"job_id": "JOB-023", "title": "Full Stack Developer", "required_skills": ["FastAPI", "Machine Learning", "Node.js"], "created_at": "2026-09-17T00:00:00"}
+{"job_id": "JOB-024", "title": "Junior AI Engineer", "required_skills": ["Machine Learning", "SQL", "Node.js"], "created_at": "2026-09-12T00:00:00"}
+{"job_id": "JOB-025", "title": "Data Analyst", "required_skills": ["SQL", "Node.js", "Machine Learning"], "created_at": "2026-08-22T00:00:00"}
+{"job_id": "JOB-026", "title": "Data Analyst", "required_skills": ["React", "Node.js", "Python"], "created_at": "2026-09-03T00:00:00"}
+{"job_id": "JOB-027", "title": "Full Stack Developer", "required_skills": ["SQL", "FastAPI", "Node.js"], "created_at": "2026-06-23T00:00:00"}
+{"job_id": "JOB-028", "title": "Data Analyst", "required_skills": ["React", "Machine Learning", "FastAPI"], "created_at": "2026-08-05T00:00:00"}
+{"job_id": "JOB-029", "title": "Python Backend Developer", "required_skills": ["Python", "Machine Learning", "React"], "created_at": "2026-06-24T00:00:00"}
+{"job_id": "JOB-030", "title": "Data Analyst", "required_skills": ["Machine Learning", "SQL", "Node.js"], "created_at": "2026-06-01T00:00:00"}
+{"job_id": "JOB-031", "title": "Data Analyst", "required_skills": ["Machine Learning", "Node.js", "React"], "created_at": "2026-09-05T00:00:00"}
+{"job_id": "JOB-032", "title": "Data Analyst", "required_skills": ["SQL", "React", "Python"], "created_at": "2026-07-04T00:00:00"}
+{"job_id": "JOB-033", "title": "Junior AI Engineer", "required_skills": ["React", "Node.js", "Python"], "created_at": "2026-08-25T00:00:00"}
+{"job_id": "JOB-034", "title": "Full Stack Developer", "required_skills": ["Machine Learning", "SQL", "Node.js"], "created_at": "2026-07-22T00:00:00"}
+{"job_id": "JOB-035", "title": "Data Analyst", "required_skills": ["React", "SQL", "Python"], "created_at": "2026-08-21T00:00:00"}
+{"job_id": "JOB-036", "title": "Python Backend Developer", "required_skills": ["SQL", "FastAPI", "Node.js"], "created_at": "2026-06-29T00:00:00"}
+{"job_id": "JOB-037", "title": "Full Stack Developer", "required_skills": ["Machine Learning", "Node.js", "React"], "created_at": "2026-09-04T00:00:00"}
+{"job_id": "JOB-038", "title": "Full Stack Developer", "required_skills": ["SQL", "Machine Learning", "FastAPI"], "created_at": "2026-09-05T00:00:00"}
+{"job_id": "JOB-039", "title": "Full Stack Developer", "required_skills": ["React", "Node.js", "FastAPI"], "created_at": "2026-08-27T00:00:00"}
+{"job_id": "JOB-040", "title": "Data Analyst", "required_skills": ["Python", "FastAPI", "Machine Learning"], "created_at": "2026-08-07T00:00:00"}
+{"job_id": "JOB-041", "title": "Full Stack Developer", "required_skills": ["Python", "FastAPI", "React"], "created_at": "2026-06-08T00:00:00"}
+{"job_id": "JOB-042", "title": "Data Analyst", "required_skills": ["FastAPI", "Node.js", "React"], "created_at": "2026-06-22T00:00:00"}
+{"job_id": "JOB-043", "title": "Python Backend Developer", "required_skills": ["FastAPI", "Machine Learning", "Python"], "created_at": "2026-08-27T00:00:00"}
+{"job_id": "JOB-044", "title": "Full Stack Developer", "required_skills": ["React", "FastAPI", "Machine Learning"], "created_at": "2026-06-12T00:00:00"}
+{"job_id": "JOB-045", "title": "Full Stack Developer", "required_skills": ["Machine Learning", "Python", "React"], "created_at": "2026-06-17T00:00:00"}
+{"job_id": "JOB-046", "title": "ML Ops Intern", "required_skills": ["Machine Learning", "React", "Python"], "created_at": "2026-08-11T00:00:00"}
+{"job_id": "JOB-047", "title": "Data Analyst", "required_skills": ["React", "SQL", "Python"], "created_at": "2026-07-21T00:00:00"}
+{"job_id": "JOB-048", "title": "ML Ops Intern", "required_skills": ["Python", "Node.js", "React"], "created_at": "2026-06-06T00:00:00"}
+{"job_id": "JOB-049", "title": "Junior AI Engineer", "required_skills": ["SQL", "Python", "FastAPI"], "created_at": "2026-09-28T00:00:00"}
+{"job_id": "JOB-050", "title": "Python Backend Developer", "required_skills": ["Machine Learning", "Python", "SQL"], "created_at": "2026-07-23T00:00:00"}
+{"job_id": "JOB-051", "title": "ML Ops Intern", "required_skills": ["Node.js", "Machine Learning", "SQL"], "created_at": "2026-09-23T00:00:00"}
+{"job_id": "JOB-052", "title": "Full Stack Developer", "required_skills": ["Machine Learning", "React", "FastAPI"], "created_at": "2026-06-11T00:00:00"}
+{"job_id": "JOB-053", "title": "Full Stack Developer", "required_skills": ["Node.js", "SQL", "Python"], "created_at": "2026-06-23T00:00:00"}
+{"job_id": "JOB-054", "title": "Python Backend Developer", "required_skills": ["Machine Learning", "FastAPI", "Node.js"], "created_at": "2026-09-02T00:00:00"}
+{"job_id": "JOB-055", "title": "Full Stack Developer", "required_skills": ["Python", "React", "SQL"], "created_at": "2026-07-30T00:00:00"}
+{"job_id": "JOB-056", "title": "Python Backend Developer", "required_skills": ["Machine Learning", "FastAPI", "React"], "created_at": "2026-09-14T00:00:00"}
+{"job_id": "JOB-057", "title": "Data Analyst", "required_skills": ["Node.js", "Machine Learning", "SQL"], "created_at": "2026-06-20T00:00:00"}
+{"job_id": "JOB-058", "title": "ML Ops Intern", "required_skills": ["Node.js", "Python", "FastAPI"], "created_at": "2026-09-12T00:00:00"}
+{"job_id": "JOB-059", "title": "Junior AI Engineer", "required_skills": ["FastAPI", "Python", "Node.js"], "created_at": "2026-06-27T00:00:00"}
+{"job_id": "JOB-060", "title": "Full Stack Developer", "required_skills": ["Python", "FastAPI", "React"], "created_at": "2026-07-28T00:00:00"}
